@@ -1,0 +1,53 @@
+\newpage
+\section{Erzwungene Konvektion: Ebene Wand}
+Kritische Reynoldszahl: $Re_{crit} = 10^5$
+
+\subsection{Allgemeines Vorgehen}
+\begin{enumerate}
+    \item Welche Geometrie hat das angeströmte Teil?
+    \item Handelt es sich um erzwungene oder natürliche Konvektion?
+    \begin{itemize}
+        \item erzwungene Konvektion: Re mit $Re_{crit}$ vergleichen
+        \item natürliche Konvektion: Ra mit $Ra_{crit}$ vergleichen
+    \end{itemize}
+    \item Daraus folgt die entsprechende Grenzschicht (laminar/turbunlent).
+    \item Nu mit der entspechenden Formel berechnen
+    \item Daraus $\bar{\alpha}$ berechnen. $\alpha=\frac{Nu_x\cdot\lambda}{x}$
+\end{enumerate}
+
+\subsection{Laminare Grenzschicht $Re < Re_{crit}$}
+\begin{itemize}
+    \item Dicke Geschwindigkeitsgrenzschicht	$\delta=4.92\cdot x\cdot Re_x^{\nicefrac{-1}{2}}$
+    \item Dicke Temperaturgrenzschicht	$\delta_T=\delta\cdot Pr^\nicefrac{1}{3}$
+    \item Widerstandsbeiwert
+    \begin{itemize}
+        \item lokal: $c_{f,x}=0.664\cdot Re_x^{\nicefrac{-1}{2}}$
+        \item gemittelt: $\bar{c_{f,L}}=1.328\cdot Re_x^{\nicefrac{-1}{2}}$
+    \end{itemize}
+    \item Nusselt-Zahl
+    \begin{itemize}
+        \item $Pr\geq 0.6$:		$Nu_x=0.332\cdot Re_x^{\nicefrac{1}{2}}\cdot Pr^\nicefrac{1}{3}$
+        \item $Pr\leq 0.6$:		$Nu_x=0.565\cdot\left(Re_x\cdot P r\right)^\nicefrac{1}{2}$
+        \item ${Pe}_x>100$:	$Nu_x=\frac{0.3387\cdot R e_x^{\nicefrac{1}{2}}\cdot P r^\nicefrac{1}{3}}{\left(1+\left(\frac{0.0468}{Pr}\right)^\nicefrac{2}{3}\right)^\nicefrac{1}{4}}$
+    \end{itemize}
+\end{itemize}
+\subsection{Turbulente Grenzschicht $Re > Re_{crit}$}
+\begin{itemize}
+    \item Widerstandsbeiwert ($Re_x\le{10}^7$)	$c_{f,x}=0.0592\cdot Re_x^{\nicefrac{-1}{5}}$
+    \item Nusselt-Zahl		$Nu_x=0.0296\cdot Re_x^{\nicefrac{4}{5}}\cdot Pr^\nicefrac{1}{3}$
+\end{itemize}
+\subsection{Vorgehen}
+\begin{itemize}
+    \item Fläche ist am Rand der Platte (nur laminar):
+    \begin{itemize}
+        \item Nusselt – Zahl mitteln:	$\bar{Nu}=2\cdot Nu_{x=L}$
+        \item daraus $\bar{\alpha}$ berechnen $\bar{\alpha}=\frac{\bar{Nu}\cdot\lambda_{fluid}}{L}$
+    \end{itemize}
+    \item Fläche beginnt erst im Abstand $x_0$ vom Plattenrand (gilt immer):
+    \begin{itemize}
+        \item $\alpha$ lokal berechnen:	$\alpha\left(x\right)=\frac{Nu_x\cdot\lambda_{fluid}}{x}$
+        \item mitteln per Integral: $\bar{\alpha}=\frac{1}{L}\int_{x_0}^{x_0+L}\alpha\left(x\right)dx$
+    \end{itemize}
+    \item Die Formel  $\bar{Nu}=2\cdot Nu_{x=L}$  folgt aus der Integration von der lokalen Formel und gilt nur dann, wenn die Reynoldzahl mit $Re_x^{\nicefrac{1}{2}}$  in $Nu_x$  eingeht. Sonst Variante 2 wählen.
+\end{itemize}
+\vfill\null

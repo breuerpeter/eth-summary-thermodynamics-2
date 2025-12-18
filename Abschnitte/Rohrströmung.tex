@@ -1,0 +1,27 @@
+\section{Rohrströmung}
+
+\begin{itemize}
+    \item Strömungsgeschwindigkeit innerhalb kreisförmigen Rohrs: 
+    \begin{equation*}
+        u(r)=2\cdot u_m\cdot \left(1-\left(\frac{r}{r_0}\right)^2\right)
+    \end{equation*}
+    \begin{itemize}
+        \item $u_m$ mittels Kontinuität ermitteln, z.B. $u_m=\frac{\dot{m}}{\rho\cdot A_s}$
+    \end{itemize}
+    \item Reynoldszahl $Re=\frac{\rho u_m D}{\nu}$, Turbulenz ab $Re>Re_\text{crit}\approx 2300$
+    \item Logarithmische Mitteltemperatur $\Delta \bar{T}$
+    \begin{equation*}
+        \Delta \bar{T}=\frac{\Delta T_{m,i}-\Delta T_{m,e}}{\ln\left(\frac{\Delta T_{m,i}}{\Delta T_{m,e}}\right)}
+    \end{equation*}
+    \begin{itemize}
+        \item Mit $\Delta T_{m,i}=T_\infty-T_i$ und $\Delta T_{m,e}=T_\infty-T_e$
+    \end{itemize}
+\end{itemize}
+
+Man kann den sogenannten Wärmedurchgangskoeffizienten k' definieren, der den Gesamtwiderstand eines zylindrischen Rohres, bestehend aus n Schichten, beschreibt:\\
+$k^{\prime}=\frac{\dot{Q}_{t o t}}{L \cdot \Delta T}=2 \pi \cdot\left(\frac{1}{\alpha_{i n} \cdot r_{i n}}+\sum_{i=1}^{n} \frac{\ln \left(r_{i+1} / r_{i}\right)}{\lambda_{i}}+\frac{1}{\alpha_{o u t} \cdot r_{o u t}}\right)^{-1}\left[\frac{W}{m \cdot K}\right]$\\
+Somit kann für ein stationär durchströmtes, quellenfreies Rohr der Länge L die Energiebilanz in kompakter Schreibweise formuliert werden:\\
+\begin{center}
+    $\dot{Q}=k^{\prime} * L * \frac{\Delta T_{m, i}-\Delta T_{m, e}}{\ln \left(\frac{\Delta T_{m, i}}{\Delta T_{m, e}}\right)}$
+\end{center}
+\vfill\null

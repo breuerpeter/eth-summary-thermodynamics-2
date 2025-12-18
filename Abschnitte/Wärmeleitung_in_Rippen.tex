@@ -1,0 +1,51 @@
+\section{Wärmeleitung in Rippen}
+\includegraphics[scale=0.3]{Grafiken/ebenerippe-stabrippe.PNG}
+\subsection{Allgemein}
+\begin{itemize}
+    \item allgemeine Rippendifferentialgleichung ($S=const,u=0$, stationär, keine Quellen/Strahlung):\\
+    $\frac{d^{2} T}{d x^{2}}-\frac{\alpha P}{\lambda S}\left(T-T_{\infty}\right)=0$ mit $\left\{\begin{array}{ll}\text { Rippenparameter } & m=\sqrt{\frac{\alpha P}{\lambda S}} \\ \text { Übertemperatur } & \theta=T-T_{\infty}\end{array}\right.$\\
+    \begin{center}
+    \boxed{
+    $$\boldsymbol{\frac{d^{2} \theta}{d x^{2}}-m^{2} \theta=0}$$}
+    \end{center}
+    \item allgemeine Lösung ${\theta}={C}_{1} {e}^{m x}+{C}_{2} {e}^{-{m} {x}}$
+    \item 1. Randbedinung: $\theta_{F}=\theta(0)=C_{1}+C_{2}$
+    \item Wärmestrom: $\dot{q}_{F}=-\left.\lambda \cdot S \cdot \frac{\partial T}{\partial x}\right|_{x=0}=-\left.\lambda \cdot S \cdot \frac{\partial \theta}{\partial x}\right|_{x=0}$
+    \item Rippenwirkungsgrad: $\eta_{R}=\frac{\dot{q}_{F}}{\dot{q}_{\max }}=\frac{\dot{q}_{F}}{\alpha \cdot A \cdot \theta_{F}}$
+    \item Geometrisches:
+    \begin{itemize}
+        \item Ebene Rippe: $S=w\cdot t$ \hspace{5pt} $P=2(w+t)$ \hspace{5pt} $dA=2(w+t)dx$
+        \item Stabrippe: $S=\pi \cdot \frac{D^2}{4}$ \hspace{5pt} $P=\pi D$ \hspace{5pt} $dA=\pi Ddx$ \hspace{5pt} %$m=\sqrt{\frac{4\alpha}{\lambda D}}$
+    \end{itemize}
+\end{itemize}
+
+\subsection{Rippe mit adiabatem Kopf}
+\begin{itemize}
+    \item Lösung: $\boldsymbol{\theta}=\boldsymbol{\theta}_{\boldsymbol{F}} \cdot \frac{\boldsymbol{\cosh} (\boldsymbol{m}(\boldsymbol{L}-\boldsymbol{x}))}{\boldsymbol{\cosh} (\boldsymbol{m} L)}$
+    \item Wärmestrom: $\dot{q}_{F}=\lambda \cdot S \cdot \theta_{F} \cdot m \cdot \tanh (m L)$
+    \item Rippenwirkungsgrad: $\eta_{R}=\frac{\tanh (m L)}{m L}$
+    \item $R_{\mathrm{Rippe}}=\frac{\theta_{\mathrm{F}}}{Q_{\mathrm{F}}}=\frac{1}{\lambda_{\mathrm{R}} \cdot S \cdot m \cdot \tanh \left(m \cdot L_{\mathrm{Rippe}}\right)}$
+    \item n parallel geschaltete Rippen:\\ 
+    $R_{\mathrm{Rippen}}=\frac{\theta_{\mathrm{F}}}{Q_{\mathrm{F}}}=\frac{1}{n\cdot\lambda_{\mathrm{R}} \cdot S \cdot m \cdot \tanh \left(m \cdot L_{\mathrm{Rippe}}\right)}$
+\end{itemize}
+
+\subsection{Sehr lange Rippe}
+\begin{itemize}
+    \item Lösung: $\boldsymbol{\theta}=\boldsymbol{\theta}_{F} \boldsymbol{e}^{-\boldsymbol{m} \boldsymbol{x}}$
+    \item Wärmestrom: $\dot{q}_{F}=\lambda \cdot S \cdot \theta_{F} \cdot m$
+    \item Rippenwirkungsgrad: $\eta_{R}=\frac{1}{m L}$
+\end{itemize}
+
+\subsection{Rippe zwischen 2 Flächen eingespannt $T_K=T(L)$}
+\begin{itemize}
+    \item Lösung: $\boldsymbol{{\theta}=\frac{{\theta}_{K} \sinh ({m} {x})+{\theta}_{F} \sinh ({m}({L}-{x}))}{\sinh ({m} {L})}}$
+    \item Wärmestrom: $\dot{q}_{F}=\lambda \cdot S \cdot m \cdot \frac{\theta_{F} \cosh (m L)-\theta_{K}}{\sinh (m L)}$
+    \item Rippenwirkungsgrad: $\eta_{R}=\frac{\cosh (m L)-\frac{\theta_{K}}{\theta_{F}}}{m L \sinh (m L)}$
+\end{itemize}
+
+\subsection{Konvektion auch am Rippenende}
+\begin{itemize}
+    \item Lösung: $\boldsymbol{{\theta}={\theta}_{{F}} \cdot \frac{\cosh ({m}({L}-{x}))+\frac{{\alpha}}{m L} \sinh ({m}({L}-{x}))}{\cosh ({m} {L})+\frac{\alpha}{m L} \sinh ({m} {L})}}$
+    \item Wärmestrom: $\dot{q}_{F}=\lambda \cdot S \cdot \theta_{F} \cdot m \cdot \frac{\sinh (m L)+\frac{\alpha}{m L} \cosh (m L)}{\cosh (m L)+\frac{\alpha}{m L} \sinh (m L)}$
+    \item Rippenwirkungsgrad: $\eta_{R}=\frac{1}{m L} \cdot \frac{\sinh (m L)+\frac{\alpha}{m L} \cosh (m L)}{\cosh (m L)+\frac{\alpha}{m L} \sinh (m L)}$
+\end{itemize}

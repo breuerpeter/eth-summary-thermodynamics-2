@@ -1,0 +1,35 @@
+\columnbreak
+\section{Freie Konvektion an senkrechter Wand}
+Reduktion auf Grössenordnungsanalysen, zwei Grenzfälle: Auftrieb $\approx$ Reibung, Auftrieb $\approx$ Trägheit
+
+\subsection{Auftrieb $\approx$ Reibung}
+\begin{itemize}
+    \item Reibung dominant, Trägheit vernachlässigbar
+    \item Rayleighzahl $Ra$
+    \begin{center}
+        $Ra=\frac{g * \beta * \Delta T * H^{3}}{v * a}$
+    \end{center}
+    \item $\Bar{\alpha}\approx\frac{\lambda\cdot Ra^{1/4}}{H}$
+    \item Nusseltzahl $Nu\approx Ra^{1/4}$
+    \item Ideales Gas: $\beta=\frac{1}{T_m}=\frac{2}{T_w+T_\infty}$
+\end{itemize}
+
+\subsection{Auftrieb $\approx$ Trägheit}
+\begin{itemize}
+    \item Trägheit dominant, Reibung vernachlässigbar
+    \item $\bar{\alpha}\approx\frac{\lambda(Ra\cdot Pr)^{1/4}}{H}$
+    \item Nusseltzahl $Nu\approx(Ra\cdot Pr)^{1/4}$
+    \item Boussinesqzahl $Bo=Ra\cdot Pr=\frac{g\beta\Delta T H^3}{a^2}$
+    \item Grasshofzahl $Gr=\frac{Ra}{Pr}=\frac{g\beta\Delta T H^3}{\nu^2}$
+    \item Rayleighzahl $Ra=\sqrt{Bo\cdot Gr}$
+    \item Experimentelle Untersuchungen bieten bessere Berechnungsmodelle als Grössenordnungslösungen:
+    \begin{itemize}
+        \item Laminare Grenzschicht an senkrechter Wand:\\
+        $\bar{Nu}=\frac{\bar{\alpha}H}{\lambda}=\left(\frac{Pr}{Pr+0.986 Pr^{1/2}+0.492}\right)^{1/4}\cdot Ra_H^{1/4}$
+        \item Turbulente Grenzschicht an senkrechter Wand:\\
+        $\bar{Nu}=\frac{\bar{\alpha}H}{\lambda}=0.13 Ra_H^{1/3}$, gültig für $Ra\in\{10^9...10^{12}\}$
+    \end{itemize}
+\end{itemize}
+
+
+

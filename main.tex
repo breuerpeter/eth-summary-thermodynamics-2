@@ -1,0 +1,141 @@
+\documentclass[fontsize=9pt,landscape]{scrartcl}
+
+%--Packages
+\usepackage[utf8]{inputenc}
+\usepackage[german]{babel}
+\usepackage{geometry}
+%[a4paper, landscape, margin=1cm]
+\geometry{
+    a4paper,
+    left=5mm,
+    right=5mm,
+    headheight=1cm,
+    top=1cm,
+    bottom=0.8cm,
+    footskip=5mm,
+}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+\usepackage{amsmath,amssymb}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{color}
+\usepackage{framed, color}
+\usepackage{sectsty}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{array}
+\usepackage[german]{babel}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{nicefrac}
+
+\setlength{\parindent}{0cm}
+
+\setitemize{leftmargin=*}\itemsep 0pt 
+\setenumerate{leftmargin=*}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+%--Remove space between listed items
+\setlist{nolistsep} 
+
+\setlength{\columnseprule}{0.5pt}
+\def\columnseprulecolor{\color{black}}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+%--Textfarben
+\definecolor{dgreen}{RGB}{0,100,0}
+\definecolor{bblue}{RGB}{0,0,200}
+\definecolor{rred}{RGB}{100,0,0}
+
+%--Farbboxen für Titel
+\definecolor{NavyBlue}{RGB}{255,100,0}
+%\definecolor{airforceblue}{RGB}{0.36,0.54,0.66}
+\setkomafont{section}{\color{white}%
+    \bfseries\large 
+    \vspace{-10pt}
+    \begin{tikzpicture}[overlay]
+    \draw[fill=NavyBlue] (-1pt,-2pt) rectangle
+    (\linewidth,10pt);
+    \end{tikzpicture}}
+
+\setkomafont{subsection}{\color{white}%
+    \bfseries\normalsize
+    \vspace{-4pt}
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!40] (-1pt,-2pt) rectangle
+    (\linewidth,10pt);
+    \end{tikzpicture}}
+
+\setkomafont{subsubsection}{\color{white}%
+    \bfseries\normalsize
+    \vspace{-2pt}
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!20] (-1pt,-2pt) rectangle
+    (\linewidth,10pt);
+    \end{tikzpicture}}
+
+\setkomafont{paragraph}{\color{white}%
+    \bfseries\footnotesize
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!100] (-2pt,-4pt) rectangle
+    (\linewidth,12.4pt);
+    \end{tikzpicture}}
+
+\setkomafont{subparagraph}{\color{white}%
+    \bfseries\footnotesize
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!20] (-2pt,-4pt) rectangle
+    (\linewidth,12.4pt);
+    \end{tikzpicture}}
+
+\titlespacing*{\section}
+{0pt}{1 ex}{1 ex}
+\titlespacing*{\subsection}
+{0pt}{1 ex}{1 ex}
+\titlespacing*{\subsubsection}
+{0pt}{1 ex}{1 ex}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\usepackage{enumitem}
+\setlist{nolistsep} %remove space between listed items
+
+\lhead{ETHZ BSc D-MAVT}
+\chead{Zusammenfassung Thermodynamik 2}
+\rhead{Version \today}
+\lfoot{Author: Alex Hansson, Peter Breuer, Mirco Wüthrich, Maximilian Knill, Nico Francalancia}
+\rfoot{\thepage}
+
+\setlength{\columnseprule}{0.5pt}
+\def\columnseprulecolor{\color{black}}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{multicols*}{3}
+
+\input{Abschnitte/Dimensionslose_Konstanten}
+\input{Abschnitte/Wärmeleitung_in_Rippen}
+\input{Abschnitte/Rohrströmung}
+\input{Abschnitte/Freie_Konvektion}
+\input{Abschnitte/Instationäre_Wärmeleitung}
+\input{Abschnitte/Erzwungene_Konvektion}
+\input{Abschnitte/Temperaturverläufe}
+\input{Abschnitte/Diagramm_VantHoff}
+\input{Abschnitte/Ad_FT_Lambda}
+\end{multicols*}
+
+
+\end{document}
+
